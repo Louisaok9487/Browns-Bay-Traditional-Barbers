@@ -5,140 +5,184 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Browns Bay Traditional Barbers | 86A Clyde Road, Browns Bay</title>
-  <meta name="description" content="Kiwi & locally owned traditional barbershop at 86A Clyde Road, Browns Bay since 2000. Precision fades, classic cuts & beard trims. Walk-ins 7 days + Setmore bookings." />
+  <meta name="description" content="Kiwi & locally owned traditional barbershop at 86A Clyde Road, Browns Bay since 2000. Precision skin fades, classic scissor cuts & razor beard trims. Walk-ins 7 days + Setmore bookings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy: #0f172a;
-      --navy-soft: #1e293b;
-      --crimson: #b91c1c;
-      --crimson-dark: #991b1b;
-      --crimson-tint: #fef2f2;
-      --crimson-border: #fecaca;
-      --gold: #b45309;
-      --cream: #fafaf9;
-      --ink: #1e293b;
-      --muted: #475569;
-      --line: #e2e8f0;
+      --bg: #0f1012;
+      --bg-alt: #15171a;
+      --card: #1a1c20;
+      --card-hover: #22252b;
+      --border: #2a2d35;
+      --border-strong: #3a3f4b;
+      --ivory: #f5f5f4;
+      --muted: #a1a1aa;
+      --subtle: #71717a;
+      --crimson: #c81e1e;
+      --crimson-hover: #a51616;
+      --brass: #d4a853;
+      --brass-soft: rgba(212, 168, 83, 0.14);
+      --navy-pole: #1e3a8a;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--ink);
-      background: #ffffff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ivory);
+      background-color: var(--bg);
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
     a { text-decoration: none; color: inherit; }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    button, input, textarea { font-family: inherit; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
+    .display-font { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 0.02em; }
 
-    /* Preview Bar (removed upon paid .co.nz launch) */
+    /* Classic Barber Pole Thin Accent Stripe */
+    .barber-stripe {
+      height: 4px;
+      width: 100%;
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--crimson) 0px,
+        var(--crimson) 14px,
+        #f8fafc 14px,
+        #f8fafc 28px,
+        var(--navy-pole) 28px,
+        var(--navy-pole) 42px,
+        #f8fafc 42px,
+        #f8fafc 56px
+      );
+    }
+
+    /* Preview Banner (removed upon paid .co.nz launch) */
     .preview-banner {
-      background: var(--navy);
-      color: #e2e8f0;
+      background: #08090a;
+      color: #d4d4d8;
       text-align: center;
       font-size: 12.5px;
       padding: 9px 16px;
-      border-bottom: 2px solid var(--crimson);
+      border-bottom: 1px solid var(--border);
     }
-    .preview-banner strong { color: #ffffff; }
+    .preview-banner strong { color: var(--brass); }
 
     /* Sticky Header */
     .nav-wrap {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
+      z-index: 45;
+      background: rgba(15, 16, 18, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
     .nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 14px 0;
+      padding: 13px 0;
       gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .monogram {
-      width: 42px;
-      height: 42px;
+      width: 44px;
+      height: 44px;
       flex-shrink: 0;
       border-radius: 10px;
-      background: var(--navy);
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 15px;
+      background: linear-gradient(145deg, #1f2229, #121316);
+      color: var(--ivory);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
-      letter-spacing: 0.05em;
-      border: 2px solid var(--crimson);
+      letter-spacing: 0.06em;
+      border: 1.5px solid var(--brass);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
     }
     .brand-text .name {
-      font-size: 17.5px;
+      font-size: 17px;
       font-weight: 800;
-      color: var(--navy);
-      line-height: 1.2;
+      color: var(--ivory);
+      line-height: 1.18;
+      letter-spacing: -0.01em;
     }
     .brand-text .sub {
-      font-size: 12px;
-      color: #64748b;
+      font-size: 11.5px;
+      color: var(--brass);
       font-weight: 600;
+      letter-spacing: 0.02em;
     }
     .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-    .nav-links { display: flex; gap: 20px; margin-right: 10px; font-size: 14px; font-weight: 600; color: var(--muted); }
-    .nav-links a:hover { color: var(--crimson); }
-    .nav-call {
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      margin-right: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--brass); }
+    .nav-book {
       background: var(--crimson);
       color: #ffffff;
       font-weight: 700;
-      font-size: 13.5px;
-      padding: 10px 16px;
+      font-size: 13px;
+      padding: 9px 15px;
       border-radius: 8px;
       white-space: nowrap;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-    .nav-call:hover { background: var(--crimson-dark); }
+    .nav-book:hover { background: var(--crimson-hover); transform: translateY(-1px); }
 
-    /* Hero */
+    /* Hero Section */
     .hero-wrap {
-      background: linear-gradient(135deg, var(--crimson-tint) 0%, #ffffff 65%);
-      border-bottom: 1px solid var(--line);
-      padding: 48px 0 54px;
+      position: relative;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(200, 30, 30, 0.14), transparent 42%),
+        radial-gradient(circle at 12% 85%, rgba(212, 168, 83, 0.09), transparent 40%),
+        var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 54px 0 60px;
     }
     .hero {
       display: grid;
-      grid-template-columns: 1.2fr 0.95fr;
-      gap: 36px;
-      align-items: start;
+      grid-template-columns: 1.18fr 0.92fr;
+      gap: 38px;
+      align-items: center;
     }
     .rating-chip {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background: #ffffff;
-      border: 1px solid var(--crimson-border);
-      color: var(--navy);
+      gap: 7px;
+      background: var(--brass-soft);
+      border: 1px solid rgba(212, 168, 83, 0.38);
+      color: var(--brass);
       font-size: 12.5px;
       font-weight: 700;
       padding: 6px 13px;
       border-radius: 999px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
     h1 {
-      font-size: 38px;
-      line-height: 1.15;
-      color: var(--navy);
-      font-weight: 800;
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      font-size: clamp(34px, 4.6vw, 50px);
+      line-height: 1.08;
+      color: var(--ivory);
+      font-weight: 700;
       margin-bottom: 16px;
-      letter-spacing: -0.02em;
+      letter-spacing: 0.01em;
     }
+    h1 span { color: var(--brass); }
     .hero-intro {
       font-size: 16px;
       color: var(--muted);
       margin-bottom: 22px;
-      max-width: 580px;
+      max-width: 560px;
     }
     .badge-row {
       display: flex;
@@ -147,10 +191,10 @@
       margin-bottom: 26px;
     }
     .badge-pill {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      color: #334155;
-      font-size: 12.5px;
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      color: #e4e4e7;
+      font-size: 12px;
       font-weight: 600;
       padding: 5px 11px;
       border-radius: 6px;
@@ -164,180 +208,263 @@
       background: var(--crimson);
       color: #ffffff;
       font-weight: 700;
-      font-size: 15px;
+      font-size: 14.5px;
       padding: 13px 22px;
       border-radius: 8px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: background 0.15s ease;
+      gap: 8px;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-    .btn-primary:hover { background: var(--crimson-dark); }
+    .btn-primary:hover { background: var(--crimson-hover); transform: translateY(-1px); }
     .btn-secondary {
-      background: var(--navy);
-      color: #ffffff;
+      background: var(--card);
+      color: var(--ivory);
+      border: 1px solid var(--border-strong);
       font-weight: 700;
-      font-size: 15px;
+      font-size: 14.5px;
       padding: 13px 20px;
       border-radius: 8px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
+    .btn-secondary:hover { border-color: var(--brass); background: var(--card-hover); }
     .btn-outline {
-      background: #ffffff;
-      color: var(--navy);
-      border: 1.5px solid #cbd5e1;
-      font-weight: 700;
-      font-size: 14.5px;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 14px;
       padding: 12px 18px;
       border-radius: 8px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
+    .btn-outline:hover { color: var(--ivory); border-color: var(--muted); }
 
-    /* Hours + Booking Policy Card */
+    /* Hours & Walk-In Card */
     .info-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-top: 4px solid var(--crimson);
+      background: var(--card);
+      border: 1px solid var(--border-strong);
       border-radius: 14px;
-      padding: 24px;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
     }
+    .info-card-inner { padding: 24px; }
     .info-card h3 {
-      font-size: 17px;
-      color: var(--navy);
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      font-size: 20px;
+      color: var(--ivory);
       margin-bottom: 4px;
-      font-weight: 800;
+      letter-spacing: 0.02em;
     }
     .info-address {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--muted);
       margin-bottom: 14px;
       padding-bottom: 12px;
-      border-bottom: 1px solid #f1f5f9;
+      border-bottom: 1px solid var(--border);
     }
     .sub-label {
       font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--crimson);
+      letter-spacing: 0.08em;
+      color: var(--brass);
       margin-bottom: 6px;
-      margin-top: 4px;
     }
     .hour-row {
       display: flex;
       justify-content: space-between;
       font-size: 13.5px;
-      padding: 6px 0;
-      border-bottom: 1px dashed var(--line);
+      padding: 7px 0;
+      border-bottom: 1px dashed var(--border);
       gap: 8px;
     }
     .hour-row:last-of-type { border-bottom: none; }
-    .hour-day { color: var(--muted); font-weight: 600; }
-    .hour-time { color: var(--navy); font-weight: 700; text-align: right; }
+    .hour-day { color: var(--muted); font-weight: 500; }
+    .hour-time { color: var(--ivory); font-weight: 700; text-align: right; }
     .policy-box {
       margin-top: 14px;
-      background: var(--cream);
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--navy);
+      background: #121316;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--brass);
       border-radius: 8px;
       padding: 12px 14px;
       font-size: 12.5px;
-      color: #334155;
+      color: #d4d4d8;
+      line-height: 1.5;
     }
-    .policy-box strong { color: var(--navy); }
+    .policy-box strong { color: var(--ivory); }
 
     /* Sections */
-    .section { padding: 52px 0; border-bottom: 1px solid var(--line); }
-    .section-alt { background: #f8fafc; }
+    .section { padding: 58px 0; border-bottom: 1px solid var(--border); }
+    .section-alt { background: var(--bg-alt); }
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 14px;
     }
     h2 {
-      font-size: 28px;
-      color: var(--navy);
-      font-weight: 800;
-      letter-spacing: -0.015em;
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      font-size: 30px;
+      color: var(--ivory);
+      font-weight: 700;
+      letter-spacing: 0.02em;
     }
     .section-sub { font-size: 14.5px; color: var(--muted); margin-top: 4px; }
-    .sample-note {
-      font-size: 12px;
-      color: #475569;
-      background: #f1f5f9;
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-weight: 600;
-    }
 
-    /* Price Board Grid */
-    .price-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-    .menu-col {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 22px;
-    }
-    .menu-col-title {
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--navy);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding-bottom: 10px;
-      margin-bottom: 12px;
-      border-bottom: 2px solid var(--navy);
+    /* Setmore-Matched Filter Tabs & Service Cards */
+    .filter-bar {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
     }
-    .menu-col-title span {
-      font-size: 11px;
-      color: var(--crimson);
+    .filter-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover { color: var(--ivory); border-color: var(--border-strong); }
+    .filter-btn.active {
+      background: var(--ivory);
+      color: #09090b;
+      border-color: var(--ivory);
       font-weight: 700;
     }
-    .price-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
+
+    .setmore-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
-      padding: 10px 0;
-      border-bottom: 1px dashed var(--line);
     }
-    .price-item:last-child { border-bottom: none; padding-bottom: 2px; }
-    .item-name { font-size: 14.5px; font-weight: 700; color: var(--navy); line-height: 1.3; }
-    .item-meta { font-size: 12px; color: #64748b; margin-top: 2px; }
-    .item-price {
-      font-size: 15.5px;
-      font-weight: 800;
-      color: var(--crimson);
-      white-space: nowrap;
+    .service-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: #1a1a1a;
+      border: 1px solid #2e2e2e;
+      border-radius: 12px;
+      padding: 14px 16px;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
     }
+    .service-card:hover {
+      background: #222222;
+      border-color: var(--brass);
+      transform: translateY(-1px);
+    }
+    .service-card.is-hidden { display: none; }
+    .service-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+    .service-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #262626;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .service-fallback-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #27272a, #18181b);
+      border: 1px solid rgba(212, 168, 83, 0.4);
+      color: var(--brass);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Oswald', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .service-info { min-width: 0; }
+    .service-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+    .service-meta {
+      font-size: 13px;
+      color: #a3a3a3;
+      margin-top: 3px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .service-price {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .service-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .book-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brass);
+      background: rgba(212, 168, 83, 0.1);
+      border: 1px solid rgba(212, 168, 83, 0.3);
+      padding: 5px 10px;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+    .service-card:hover .book-pill {
+      background: var(--brass);
+      color: #09090b;
+    }
+    .chevron {
+      color: #a3a3a3;
+      font-size: 18px;
+      line-height: 1;
+      font-weight: 500;
+    }
+
     .book-strip {
       margin-top: 26px;
-      background: var(--navy);
-      color: #ffffff;
+      background: linear-gradient(135deg, #1a1c22 0%, #121317 100%);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--crimson);
       border-radius: 12px;
-      padding: 20px 24px;
+      padding: 22px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 16px;
     }
-    .book-strip p { font-size: 14px; color: #cbd5e1; margin-top: 3px; }
+    .book-strip strong { font-size: 16px; color: var(--ivory); }
+    .book-strip p { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
 
     /* Barbers Highlight */
     .barber-grid {
@@ -346,23 +473,32 @@
       gap: 18px;
     }
     .barber-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 22px;
+      padding: 24px;
     }
     .barber-badge {
       display: inline-block;
-      background: var(--crimson-tint);
-      color: var(--crimson);
-      border: 1px solid var(--crimson-border);
+      background: var(--brass-soft);
+      color: var(--brass);
+      border: 1px solid rgba(212, 168, 83, 0.32);
       font-size: 11px;
       font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
       padding: 3px 9px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
-    .barber-card h3 { font-size: 17px; color: var(--navy); font-weight: 800; margin-bottom: 6px; }
+    .barber-card h3 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      font-size: 19px;
+      color: var(--ivory);
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
     .barber-card p { font-size: 13.5px; color: var(--muted); }
 
     /* Contact & Enquiry */
@@ -373,27 +509,29 @@
       align-items: start;
     }
     .loc-box, .form-box {
-      background: #ffffff;
-      border: 1px solid var(--line);
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px;
+      padding: 26px;
     }
     .loc-box h3, .form-box h3 {
-      font-size: 19px;
-      color: var(--navy);
-      margin-bottom: 10px;
-      font-weight: 800;
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      font-size: 21px;
+      color: var(--ivory);
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
     }
-    .loc-item { margin-bottom: 14px; font-size: 14.5px; color: #334155; }
+    .loc-item { margin-bottom: 15px; font-size: 14.5px; color: #e4e4e7; }
     .loc-item strong {
       display: block;
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #64748b;
-      margin-bottom: 2px;
+      letter-spacing: 0.07em;
+      color: var(--brass);
+      margin-bottom: 3px;
     }
-    .form-box p.sub { font-size: 13.5px; color: #64748b; margin-bottom: 16px; }
+    .form-box p.sub { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
     .form-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -404,25 +542,25 @@
       display: block;
       font-size: 12px;
       font-weight: 700;
-      color: #334155;
-      margin-bottom: 4px;
+      color: #d4d4d8;
+      margin-bottom: 5px;
     }
     input, textarea {
       width: 100%;
-      padding: 11px 12px;
-      border: 1px solid #cbd5e1;
+      padding: 11px 13px;
+      border: 1px solid var(--border-strong);
       border-radius: 8px;
       font-size: 14px;
-      color: var(--navy);
-      background: #f8fafc;
-      font-family: inherit;
+      color: var(--ivory);
+      background: #101114;
     }
+    input::placeholder, textarea::placeholder { color: var(--subtle); }
     input:focus, textarea:focus {
       outline: none;
-      border-color: var(--crimson);
-      background: #ffffff;
+      border-color: var(--brass);
+      background: #14161a;
     }
-    textarea { height: 90px; resize: vertical; margin-bottom: 14px; }
+    textarea { height: 92px; resize: vertical; margin-bottom: 14px; }
     .submit-btn {
       width: 100%;
       background: var(--crimson);
@@ -433,13 +571,14 @@
       font-weight: 700;
       border-radius: 8px;
       cursor: pointer;
+      transition: background 0.15s ease;
     }
-    .submit-btn:hover { background: var(--crimson-dark); }
+    .submit-btn:hover { background: var(--crimson-hover); }
 
     footer {
-      background: var(--navy);
-      color: #cbd5e1;
-      padding: 26px 0 42px;
+      background: #08090a;
+      color: var(--muted);
+      padding: 28px 0 42px;
       font-size: 13px;
     }
     .footer-inner {
@@ -451,85 +590,89 @@
 
     @media (max-width: 860px) {
       .nav-links { display: none; }
-      .hero, .price-grid, .barber-grid, .contact-grid, .form-row {
+      .hero, .setmore-grid, .barber-grid, .contact-grid, .form-row {
         grid-template-columns: 1fr;
       }
-      .hero-wrap { padding: 30px 0 38px; }
-      .section { padding: 36px 0; }
-      h1 { font-size: 29px; }
-      h2 { font-size: 23px; }
+      .hero-wrap { padding: 34px 0 42px; }
+      .section { padding: 40px 0; }
       .cta-row a { flex: 1 1 100%; text-align: center; }
-      .brand-text .name { font-size: 15.5px; }
+      .brand-text .name { font-size: 15px; }
+      .book-pill { display: none; }
     }
   </style>
 </head>
 <body>
   <div class="preview-banner">
-    <strong>Concept Preview for José &amp; Browns Bay Traditional Barbers</strong> · Prices &amp; hours synced from your Setmore &amp; fully editable before launch
+    <strong>Concept Preview for José &amp; Browns Bay Traditional Barbers</strong> · Photos, prices &amp; hours synced with your Setmore &amp; fully editable before launch
   </div>
+  <div class="barber-stripe"></div>
 
-  <div class="nav-wrap">
+  <header class="nav-wrap">
     <div class="container nav">
       <a href="#" class="brand">
         <div class="monogram">BB</div>
         <div class="brand-text">
           <div class="name">Browns Bay Traditional Barbers</div>
-          <div class="sub">86A Clyde Road · Kiwi &amp; Local Owned Since 2000</div>
+          <div class="sub">86A Clyde Road · Est. 2000</div>
         </div>
       </a>
       <div class="nav-actions">
         <nav class="nav-links">
-          <a href="#prices">Price Board</a>
-          <a href="#booking">Walk-Ins &amp; Bookings</a>
+          <a href="#prices">Cuts &amp; Prices</a>
+          <a href="#booking">Hours &amp; Walk-Ins</a>
+          <a href="#about">Our Shop</a>
           <a href="#contact">Find Us</a>
         </nav>
-        <a href="tel:+6494795660" class="nav-call">Call 09 479 5660</a>
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="nav-book">Book Online →</a>
       </div>
     </div>
-  </div>
+  </header>
 
   <section class="hero-wrap">
     <div class="container hero">
       <div>
-        <div class="rating-chip">★ 4.8 Google Rating (290+ Reviews) · Est. 2000</div>
-        <h1>Traditional Barbering &amp; Precision Fades in the Heart of Browns Bay</h1>
+        <div class="rating-chip">★ 4.8 Google Rating (290+ Reviews) · Kiwi &amp; Local Owned</div>
+        <h1>Traditional Barbering &amp; <span>Precision Fades</span> in Browns Bay</h1>
         <p class="hero-intro">
-          Proudly Kiwi and locally owned at 86A Clyde Road for over 25 years. Drop in 7 days a week for classic scissor cuts, razor-sharp skin fades, beard line-ups, and quality men's grooming — no appointment needed for walk-ins.
+          Proudly looking after the North Shore from 86A Clyde Road for over 25 years. Walk in 7 days a week for classic scissor cuts, razor-sharp skin fades, and hot-towel style beard line-ups — or book your midday slot online.
         </p>
         <div class="badge-row">
           <span class="badge-pill">Walk-Ins Welcome 7 Days</span>
           <span class="badge-pill">30+ Years Barbering Craft</span>
-          <span class="badge-pill">Thu–Sat Midday Setmore Slots</span>
+          <span class="badge-pill">José &amp; Chaz Online Slots (Thu–Sat)</span>
         </div>
         <div class="cta-row">
-          <a href="https://traditionalbarbers.setmore.com/" target="_blank" rel="noopener" class="btn-primary">Book Online (Setmore) →</a>
+          <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="btn-primary">Book Online (Setmore) →</a>
           <a href="tel:+6494795660" class="btn-secondary">Call 09 479 5660</a>
           <a href="https://maps.app.goo.gl/qfBEnECGJHXxnhab8" target="_blank" rel="noopener" class="btn-outline">Google Maps Directions</a>
         </div>
       </div>
 
       <div class="info-card" id="booking">
-        <h3>Shop Walk-In Hours (Open 7 Days)</h3>
-        <div class="info-address">86A Clyde Road, Browns Bay, Auckland 0630</div>
-        <div class="sub-label">Walk-Ins All Day Every Day</div>
-        <div class="hour-row">
-          <span class="hour-day">Monday – Friday</span>
-          <span class="hour-time">9:00 AM – 5:30 PM</span>
-        </div>
-        <div class="hour-row">
-          <span class="hour-day">Saturday</span>
-          <span class="hour-time">9:00 AM – 4:00 PM</span>
-        </div>
-        <div class="hour-row">
-          <span class="hour-day">Sunday</span>
-          <span class="hour-time">9:30 AM – 4:00 PM</span>
-        </div>
+        <div class="barber-stripe"></div>
+        <div class="info-card-inner">
+          <h3>Shop Walk-In Hours (Open 7 Days)</h3>
+          <div class="info-address">86A Clyde Road, Browns Bay, Auckland 0630</div>
+          <div class="sub-label">Walk-Ins All Day Every Day</div>
+          <div class="hour-row">
+            <span class="hour-day">Monday – Friday</span>
+            <span class="hour-time">9:00 AM – 5:30 PM</span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">Saturday</span>
+            <span class="hour-time">9:00 AM – 4:00 PM</span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">Sunday</span>
+            <span class="hour-time">9:30 AM – 4:00 PM</span>
+          </div>
 
-        <div class="policy-box">
-          <strong>Online Appointments (11am – 2pm Window):</strong><br />
-          • <strong>José:</strong> Bookings available Thu &amp; Fri 11:00am – 2:00pm<br />
-          • <strong>Chaz:</strong> Bookings available Thu, Fri &amp; Sat 11:00am – 2:00pm<br />
-          <em>All other hours &amp; days are walk-ins with our full barber team!</em>
+          <div class="policy-box">
+            <strong>Online Appointments (11:00 AM – 2:00 PM Window):</strong><br />
+            • <strong>José:</strong> Online bookings Thu &amp; Fri 11:00am – 2:00pm<br />
+            • <strong>Chaz:</strong> Online bookings Thu, Fri &amp; Sat 11:00am – 2:00pm<br />
+            <em>All other hours &amp; days are walk-ins with our full barber team — no booking needed!</em>
+          </div>
         </div>
       </div>
     </div>
@@ -540,163 +683,256 @@
       <div class="section-head">
         <div>
           <h2>Service &amp; Price Board</h2>
-          <p class="section-sub">Straightforward local pricing for men, students, school boys, and senior lads.</p>
+          <p class="section-sub">Tap any cut below to book a Thu–Sat midday slot on Setmore, or walk straight in 7 days a week.</p>
         </div>
-        <span class="sample-note">Walk-ins 7 days · Or book Thu–Sat 11am–2pm online</span>
       </div>
 
-      <div class="price-grid">
-        <div class="menu-col">
-          <div class="menu-col-title">Classic Cuts &amp; Clippers <span>NZD</span></div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Men's Haircut</div>
-              <div class="item-meta">Tailored scissor &amp; clipper cut · ~35 mins</div>
-            </div>
-            <div class="item-price">$38</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Long Hair Cut</div>
-              <div class="item-meta">Full restyle &amp; scissor work · ~40 mins</div>
-            </div>
-            <div class="item-price">$50</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">All Over Clipper Cut</div>
-              <div class="item-meta">Clean buzz cut &amp; neck tidy · ~20 mins</div>
-            </div>
-            <div class="item-price">$25</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Senior Lads</div>
-              <div class="item-meta">Full head $28 · Back &amp; sides only $20</div>
-            </div>
-            <div class="item-price">$28</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Uni Student Cut</div>
-              <div class="item-meta">Excluding fades / taper fades · ~30 mins</div>
-            </div>
-            <div class="item-price">$35</div>
-          </div>
-        </div>
+      <div class="filter-bar" role="tablist" aria-label="Service categories">
+        <button type="button" class="filter-btn active" data-filter="all">All Services (17)</button>
+        <button type="button" class="filter-btn" data-filter="fades">Fades &amp; Tapers</button>
+        <button type="button" class="filter-btn" data-filter="classic">Classic, Students &amp; Seniors</button>
+        <button type="button" class="filter-btn" data-filter="beard">Beards &amp; Cut Combos</button>
+      </div>
 
-        <div class="menu-col">
-          <div class="menu-col-title">Fades &amp; School Cuts <span>NZD</span></div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Skin Fade / Taper Fade</div>
-              <div class="item-meta">Seamless blended fade · ~40 mins</div>
+      <div class="setmore-grid" id="service-grid">
+        <!-- 1. Taper fades -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+          <div class="service-left">
+            <img src="images/taper-fades.png" alt="Taper fades" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Taper Fades</div>
+              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$40</span></div>
             </div>
-            <div class="item-price">$40</div>
           </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Zero Fade / Zero Taper</div>
-              <div class="item-meta">Ultra-clean zero blend · ~45 mins</div>
-            </div>
-            <div class="item-price">$45</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Razor Fade</div>
-              <div class="item-meta">Foil/razor finish fade · ~45 mins</div>
-            </div>
-            <div class="item-price">$45</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">School Kids Cut</div>
-              <div class="item-meta">Excluding fades &amp; taper fades · ~30 mins</div>
-            </div>
-            <div class="item-price">$30</div>
-          </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">School Boy Skin Fade</div>
-              <div class="item-meta">Sharp school fade · ~35 mins</div>
-            </div>
-            <div class="item-price">$40</div>
-          </div>
-        </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
 
-        <div class="menu-col">
-          <div class="menu-col-title">Combos &amp; Beard Care <span>NZD</span></div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Zero Fade + Beard</div>
-              <div class="item-meta">Complete zero fade &amp; beard sculpt · ~40 mins</div>
+        <!-- 2. Skin Fades -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+          <div class="service-left">
+            <img src="images/skin-fades.png" alt="Skin Fades" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Skin Fades</div>
+              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$40</span></div>
             </div>
-            <div class="item-price">$65</div>
           </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Skin Fade + Beard</div>
-              <div class="item-meta">Full skin fade &amp; razor beard tidy · ~55 mins</div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 3. Zero taper fade -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+          <div class="service-left">
+            <img src="images/zero-taper-fade.png" alt="Zero taper fade" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Zero Taper Fade</div>
+              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$45</span></div>
             </div>
-            <div class="item-price">$60</div>
           </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Styled Haircut + Beard</div>
-              <div class="item-meta">Classic cut + beard (excl. fades) · ~45 mins</div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 4. Zero fade -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+          <div class="service-left">
+            <img src="images/zero-fade.png" alt="Zero fade" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Zero Fade</div>
+              <div class="service-meta"><span>45 mins</span> · <span class="service-price">$45</span></div>
             </div>
-            <div class="item-price">$60</div>
           </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Beard Trim &amp; Razor Line-Up</div>
-              <div class="item-meta">Crisp cheek &amp; neck razor finish · ~15 mins</div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 5. Razor Fades -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+          <div class="service-left">
+            <img src="images/razor-fades.png" alt="Razor Fades" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Razor Fades</div>
+              <div class="service-meta"><span>45 mins</span> · <span class="service-price">$45</span></div>
             </div>
-            <div class="item-price">$20</div>
           </div>
-          <div class="price-item">
-            <div>
-              <div class="item-name">Goatee Trim</div>
-              <div class="item-meta">Quick tidy &amp; shape · ~10 mins</div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 6. School Boy Skin Fade -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+          <div class="service-left">
+            <img src="images/school-boy-skin-fade.png" alt="School Boy Skin Fade" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">School Boy Skin Fade</div>
+              <div class="service-meta"><span>35 mins</span> · <span class="service-price">$40</span></div>
             </div>
-            <div class="item-price">$10</div>
           </div>
-        </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 7. Men's Haircut -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+          <div class="service-left">
+            <img src="images/mens-haircut.png" alt="Men's Haircut" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Men's Haircut</div>
+              <div class="service-meta"><span>35 mins</span> · <span class="service-price">$38</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 8. Long Hair Cuts -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+          <div class="service-left">
+            <img src="images/long-hair-cuts.png" alt="Long Hair Cuts" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Long Hair Cuts</div>
+              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$50</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 9. All Over Clipper Cut -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+          <div class="service-left">
+            <img src="images/all-over-clipper-cut.png" alt="All Over Clipper Cut" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">All Over Clipper Cut</div>
+              <div class="service-meta"><span>20 mins</span> · <span class="service-price">$25</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 10. Uni-Student -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+          <div class="service-left">
+            <img src="images/uni-student.png" alt="Uni-Student Haircut" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Uni-Student (Excl. Fades / Taper Fades)</div>
+              <div class="service-meta"><span>30 mins</span> · <span class="service-price">$35</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 11. School Kids -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+          <div class="service-left">
+            <img src="images/school-kids.png" alt="School Kids Haircut" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">School Kids (Excl. Fades &amp; Taper Fades)</div>
+              <div class="service-meta"><span>30 mins</span> · <span class="service-price">$30</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 12. Senior Lads -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+          <div class="service-left">
+            <img src="images/senior-lads.png" alt="Senior Lads Cut" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Senior Lads</div>
+              <div class="service-meta"><span>20 mins · Full head $28 (Back &amp; sides $20)</span> · <span class="service-price">$28</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 13. Skin Fade + Beard -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+          <div class="service-left">
+            <img src="images/skin-fade-beard.png" alt="Skin Fade + Beard" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Skin Fade + Beard</div>
+              <div class="service-meta"><span>55 mins</span> · <span class="service-price">$60</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 14. Zero Fade & Beard -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+          <div class="service-left">
+            <div class="service-fallback-icon" aria-hidden="true">ZF+B</div>
+            <div class="service-info">
+              <div class="service-name">Zero Fade &amp; Beard</div>
+              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$65</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 15. Styled Hair Cut + Beard -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+          <div class="service-left">
+            <img src="images/styled-hair-cut-beard.png" alt="Styled Hair Cut + Beard" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Styled Hair Cut + Beard (Excl. Fades)</div>
+              <div class="service-meta"><span>45 mins</span> · <span class="service-price">$60</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 16. Beard Trim Razor Line Up -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+          <div class="service-left">
+            <img src="images/beard-trim-razor-line-up.png" alt="Beard Trim Razor Line Up" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Beard Trim Razor Line-Up</div>
+              <div class="service-meta"><span>15 mins</span> · <span class="service-price">$20</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
+
+        <!-- 17. Goatees -->
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+          <div class="service-left">
+            <img src="images/goatees.png" alt="Goatees" class="service-thumb" loading="lazy" />
+            <div class="service-info">
+              <div class="service-name">Goatees</div>
+              <div class="service-meta"><span>10 mins</span> · <span class="service-price">$10</span></div>
+            </div>
+          </div>
+          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+        </a>
       </div>
 
       <div class="book-strip">
         <div>
-          <strong>Want to lock in a Thursday, Friday, or Saturday 11am–2pm slot with José or Chaz?</strong>
-          <p>Book online in seconds via Setmore, or just walk straight into 86A Clyde Road any day of the week.</p>
+          <strong>Lock in a Thursday, Friday, or Saturday 11:00 AM – 2:00 PM slot with José or Chaz</strong>
+          <p>Select your barber and time directly on our official Setmore booking page, or walk straight in 7 days a week.</p>
         </div>
-        <a href="https://traditionalbarbers.setmore.com/" target="_blank" rel="noopener" class="btn-primary">Book with José or Chaz →</a>
+        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="btn-primary">Choose Barber &amp; Time →</a>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section section-alt" id="about">
     <div class="container">
       <div class="section-head">
         <div>
           <h2>Why North Shore Locals Choose Us</h2>
-          <p class="section-sub">Relaxed, proper barbershop atmosphere just a short stroll from Browns Bay Beach.</p>
+          <p class="section-sub">Proper traditional barbershop craft just a short stroll from Browns Bay Beach.</p>
         </div>
       </div>
       <div class="barber-grid">
         <div class="barber-card">
           <span class="barber-badge">Established 2000</span>
           <h3>25+ Years on Clyde Road</h3>
-          <p>Founded by José Ramos with over 30 years of barbering craftsmanship, looking after generations of East Coast Bays families.</p>
+          <p>Founded by José Ramos with over 30 years of barbering craftsmanship, looking after generations of East Coast Bays locals.</p>
         </div>
         <div class="barber-card">
-          <span class="barber-badge">4 Experienced Barbers</span>
-          <h3>Walk-Ins Every Day</h3>
-          <p>No need to plan days ahead — our team is on the floor 7 days a week for walk-in cuts, fades, and beard trims.</p>
+          <span class="barber-badge">Full Barber Team</span>
+          <h3>Walk-Ins 7 Days a Week</h3>
+          <p>No need to book days ahead — our experienced barbers are on the floor every day for walk-in cuts, skin fades, and beard trims.</p>
         </div>
         <div class="barber-card">
-          <span class="barber-badge">Grooming Essentials</span>
-          <h3>Quality Products In-Store</h3>
-          <p>Stocking trusted pomades, clays, beard oils, and shaving gear to keep your cut sharp between visits.</p>
+          <span class="barber-badge">Grooming Gear</span>
+          <h3>Barbershop Products In-Store</h3>
+          <p>Stocking quality pomades, matte clays, beard oils, and traditional shaving essentials to keep your cut sharp at home.</p>
         </div>
       </div>
     </div>
@@ -711,23 +947,23 @@
           86A Clyde Road, Browns Bay, Auckland 0630
         </div>
         <div class="loc-item">
-          <strong>Phone</strong>
-          <a href="tel:+6494795660" style="color:var(--crimson);font-weight:700;">09 479 5660</a>
+          <strong>Shop Phone</strong>
+          <a href="tel:+6494795660" style="color:var(--brass);font-weight:700;">09 479 5660</a>
         </div>
         <div class="loc-item">
-          <strong>Walk-In Hours</strong>
+          <strong>7-Day Walk-In Hours</strong>
           Mon–Fri 9:00am–5:30pm · Sat 9:00am–4:00pm · Sun 9:30am–4:00pm
         </div>
         <div class="loc-item" style="margin-bottom:0;">
           <strong>Directions &amp; Parking</strong>
-          Right in Browns Bay Village with convenient street and village parking nearby.<br />
-          <a href="https://maps.app.goo.gl/qfBEnECGJHXxnhab8" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;color:var(--navy);font-weight:700;text-decoration:underline;">Open in Google Maps ↗</a>
+          Located right in Browns Bay Village with convenient street and village parking nearby.<br />
+          <a href="https://maps.app.goo.gl/qfBEnECGJHXxnhab8" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;color:var(--ivory);font-weight:700;text-decoration:underline;">Open in Google Maps ↗</a>
         </div>
       </div>
 
       <div class="form-box">
         <h3>Send Us a Quick Message</h3>
-        <p class="sub">Questions about group/wedding cuts, walk-in times, or products? Drop us a note below.</p>
+        <p class="sub">Questions about group or wedding cuts, walk-in wait times, or grooming products? Drop us a note below.</p>
         <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="contact" />
           <p style="display:none;"><label>Don't fill this out: <input name="bot-field" /></label></p>
@@ -750,10 +986,30 @@
   </section>
 
   <footer>
+    <div class="barber-stripe" style="margin-bottom:24px;"></div>
     <div class="container footer-inner">
       <div>&copy; 2026 Browns Bay Traditional Barbers · 86A Clyde Road, Browns Bay, Auckland</div>
-      <div>Phone: 09 479 5660 · Kiwi &amp; Locally Owned</div>
+      <div>Phone: 09 479 5660 · Kiwi &amp; Locally Owned Since 2000</div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll(".filter-btn");
+      var cards = document.querySelectorAll(".service-card");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener("click", function () {
+          var cat = this.getAttribute("data-filter");
+          for (var b = 0; b < buttons.length; b++) {
+            buttons[b].classList.toggle("active", buttons[b] === this);
+          }
+          for (var c = 0; c < cards.length; c++) {
+            var itemCat = cards[c].getAttribute("data-cat");
+            cards[c].classList.toggle("is-hidden", cat !== "all" && itemCat !== cat);
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
