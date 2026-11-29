@@ -304,7 +304,8 @@
     .policy-box strong { color: var(--ivory); }
 
     /* Sections */
-    .section { padding: 58px 0; border-bottom: 1px solid var(--border); }
+    .section { padding: 58px 0; border-bottom: 1px solid var(--border); scroll-margin-top: 82px; }
+    #booking { scroll-margin-top: 90px; }
     .section-alt { background: var(--bg-alt); }
     .section-head {
       display: flex;
@@ -696,7 +697,7 @@
 
       <div class="setmore-grid" id="service-grid">
         <!-- 1. Taper fades -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+        <a data-service-key="taper-fades" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=cec19567-abf5-4418-bec6-46f3739263b1&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="fades">
           <div class="service-left">
             <img src="images/taper-fades.png" alt="Taper fades" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -708,7 +709,7 @@
         </a>
 
         <!-- 2. Skin Fades -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+        <a data-service-key="skin-fades" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
           <div class="service-left">
             <img src="images/skin-fades.png" alt="Skin Fades" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -720,7 +721,7 @@
         </a>
 
         <!-- 3. Zero taper fade -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+        <a data-service-key="zero-taper-fade" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
           <div class="service-left">
             <img src="images/zero-taper-fade.png" alt="Zero taper fade" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -732,7 +733,7 @@
         </a>
 
         <!-- 4. Zero fade -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+        <a data-service-key="zero-fade" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
           <div class="service-left">
             <img src="images/zero-fade.png" alt="Zero fade" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -744,7 +745,7 @@
         </a>
 
         <!-- 5. Razor Fades -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+        <a data-service-key="razor-fades" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
           <div class="service-left">
             <img src="images/razor-fades.png" alt="Razor Fades" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -756,7 +757,7 @@
         </a>
 
         <!-- 6. School Boy Skin Fade -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
+        <a data-service-key="school-boy-skin-fade" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
           <div class="service-left">
             <img src="images/school-boy-skin-fade.png" alt="School Boy Skin Fade" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -768,7 +769,7 @@
         </a>
 
         <!-- 7. Men's Haircut -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+        <a data-service-key="mens-haircut" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
           <div class="service-left">
             <img src="images/mens-haircut.png" alt="Men's Haircut" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -780,7 +781,7 @@
         </a>
 
         <!-- 8. Long Hair Cuts -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+        <a data-service-key="long-hair-cuts" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
           <div class="service-left">
             <img src="images/long-hair-cuts.png" alt="Long Hair Cuts" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -792,7 +793,7 @@
         </a>
 
         <!-- 9. All Over Clipper Cut -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+        <a data-service-key="all-over-clipper-cut" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
           <div class="service-left">
             <img src="images/all-over-clipper-cut.png" alt="All Over Clipper Cut" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -804,7 +805,7 @@
         </a>
 
         <!-- 10. Uni-Student -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+        <a data-service-key="uni-student" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
           <div class="service-left">
             <img src="images/uni-student.png" alt="Uni-Student Haircut" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -816,7 +817,7 @@
         </a>
 
         <!-- 11. School Kids -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+        <a data-service-key="school-kids" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
           <div class="service-left">
             <img src="images/school-kids.png" alt="School Kids Haircut" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -828,7 +829,7 @@
         </a>
 
         <!-- 12. Senior Lads -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
+        <a data-service-key="senior-lads" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
           <div class="service-left">
             <img src="images/senior-lads.png" alt="Senior Lads Cut" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -840,7 +841,7 @@
         </a>
 
         <!-- 13. Skin Fade + Beard -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+        <a data-service-key="skin-fade-beard" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
           <div class="service-left">
             <img src="images/skin-fade-beard.png" alt="Skin Fade + Beard" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -852,7 +853,7 @@
         </a>
 
         <!-- 14. Zero Fade & Beard -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+        <a data-service-key="zero-fade-beard" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
           <div class="service-left">
             <div class="service-fallback-icon" aria-hidden="true">ZF+B</div>
             <div class="service-info">
@@ -864,7 +865,7 @@
         </a>
 
         <!-- 15. Styled Hair Cut + Beard -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+        <a data-service-key="styled-hair-cut-beard" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
           <div class="service-left">
             <img src="images/styled-hair-cut-beard.png" alt="Styled Hair Cut + Beard" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -876,7 +877,7 @@
         </a>
 
         <!-- 16. Beard Trim Razor Line Up -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+        <a data-service-key="beard-trim-razor-line-up" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
           <div class="service-left">
             <img src="images/beard-trim-razor-line-up.png" alt="Beard Trim Razor Line Up" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -888,7 +889,7 @@
         </a>
 
         <!-- 17. Goatees -->
-        <a href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
+        <a data-service-key="goatees" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
           <div class="service-left">
             <img src="images/goatees.png" alt="Goatees" class="service-thumb" loading="lazy" />
             <div class="service-info">
@@ -995,8 +996,45 @@
 
   <script>
     (function () {
-      var buttons = document.querySelectorAll(".filter-btn");
+      // Direct Setmore step=staff deep-link UUIDs per service (paste either UUID or full URL)
+      var SETMORE_BASE = "https://traditionalbarbers.setmore.com/book";
+      var SETMORE_PRODUCT_IDS = {
+        "taper-fades": "cec19567-abf5-4418-bec6-46f3739263b1",
+        "skin-fades": "",
+        "zero-taper-fade": "",
+        "zero-fade": "",
+        "razor-fades": "",
+        "school-boy-skin-fade": "",
+        "mens-haircut": "",
+        "long-hair-cuts": "",
+        "all-over-clipper-cut": "",
+        "uni-student": "",
+        "school-kids": "",
+        "senior-lads": "",
+        "skin-fade-beard": "",
+        "zero-fade-beard": "",
+        "styled-hair-cut-beard": "",
+        "beard-trim-razor-line-up": "",
+        "goatees": ""
+      };
+
       var cards = document.querySelectorAll(".service-card");
+      for (var s = 0; s < cards.length; s++) {
+        var key = cards[s].getAttribute("data-service-key");
+        var rawVal = key && SETMORE_PRODUCT_IDS[key] ? SETMORE_PRODUCT_IDS[key].trim() : "";
+        if (rawVal) {
+          if (rawVal.indexOf("http") === 0) {
+            cards[s].setAttribute("href", rawVal);
+          } else {
+            cards[s].setAttribute(
+              "href",
+              SETMORE_BASE + "?step=staff&products=" + encodeURIComponent(rawVal) + "&type=service"
+            );
+          }
+        }
+      }
+
+      var buttons = document.querySelectorAll(".filter-btn");
       for (var i = 0; i < buttons.length; i++) {
         buttons[i].addEventListener("click", function () {
           var cat = this.getAttribute("data-filter");
