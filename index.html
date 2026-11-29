@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Browns Bay Traditional Barbers | 86A Clyde Road, Browns Bay</title>
+  <meta name="description" content="Kiwi & locally owned traditional barbershop at 86A Clyde Road, Browns Bay since 2000. Precision fades, classic cuts & beard trims. Walk-ins 7 days + Setmore bookings." />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-soft: #1e293b;
+      --crimson: #b91c1c;
+      --crimson-dark: #991b1b;
+      --crimson-tint: #fef2f2;
+      --crimson-border: #fecaca;
+      --gold: #b45309;
+      --cream: #fafaf9;
+      --ink: #1e293b;
+      --muted: #475569;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: #ffffff;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+    /* Preview Bar (removed upon paid .co.nz launch) */
+    .preview-banner {
+      background: var(--navy);
+      color: #e2e8f0;
+      text-align: center;
+      font-size: 12.5px;
+      padding: 9px 16px;
+      border-bottom: 2px solid var(--crimson);
+    }
+    .preview-banner strong { color: #ffffff; }
+
+    /* Sticky Header */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .monogram {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.05em;
+      border: 2px solid var(--crimson);
+    }
+    .brand-text .name {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .brand-text .sub {
+      font-size: 12px;
+      color: #64748b;
+      font-weight: 600;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .nav-links { display: flex; gap: 20px; margin-right: 10px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--crimson); }
+    .nav-call {
+      background: var(--crimson);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .nav-call:hover { background: var(--crimson-dark); }
+
+    /* Hero */
+    .hero-wrap {
+      background: linear-gradient(135deg, var(--crimson-tint) 0%, #ffffff 65%);
+      border-bottom: 1px solid var(--line);
+      padding: 48px 0 54px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.95fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .rating-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--crimson-border);
+      color: var(--navy);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 38px;
+      line-height: 1.15;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    .hero-intro {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 22px;
+      max-width: 580px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+    .badge-pill {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #334155;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 6px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-primary {
+      background: var(--crimson);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 22px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease;
+    }
+    .btn-primary:hover { background: var(--crimson-dark); }
+    .btn-secondary {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 20px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1.5px solid #cbd5e1;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hours + Booking Policy Card */
+    .info-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--crimson);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+    }
+    .info-card h3 {
+      font-size: 17px;
+      color: var(--navy);
+      margin-bottom: 4px;
+      font-weight: 800;
+    }
+    .info-address {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .sub-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--crimson);
+      margin-bottom: 6px;
+      margin-top: 4px;
+    }
+    .hour-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      padding: 6px 0;
+      border-bottom: 1px dashed var(--line);
+      gap: 8px;
+    }
+    .hour-row:last-of-type { border-bottom: none; }
+    .hour-day { color: var(--muted); font-weight: 600; }
+    .hour-time { color: var(--navy); font-weight: 700; text-align: right; }
+    .policy-box {
+      margin-top: 14px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--navy);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 12.5px;
+      color: #334155;
+    }
+    .policy-box strong { color: var(--navy); }
+
+    /* Sections */
+    .section { padding: 52px 0; border-bottom: 1px solid var(--line); }
+    .section-alt { background: #f8fafc; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    h2 {
+      font-size: 28px;
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    .section-sub { font-size: 14.5px; color: var(--muted); margin-top: 4px; }
+    .sample-note {
+      font-size: 12px;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    /* Price Board Grid */
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .menu-col {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .menu-col-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .menu-col-title span {
+      font-size: 11px;
+      color: var(--crimson);
+      font-weight: 700;
+    }
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--line);
+    }
+    .price-item:last-child { border-bottom: none; padding-bottom: 2px; }
+    .item-name { font-size: 14.5px; font-weight: 700; color: var(--navy); line-height: 1.3; }
+    .item-meta { font-size: 12px; color: #64748b; margin-top: 2px; }
+    .item-price {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--crimson);
+      white-space: nowrap;
+    }
+    .book-strip {
+      margin-top: 26px;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .book-strip p { font-size: 14px; color: #cbd5e1; margin-top: 3px; }
+
+    /* Barbers Highlight */
+    .barber-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .barber-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .barber-badge {
+      display: inline-block;
+      background: var(--crimson-tint);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .barber-card h3 { font-size: 17px; color: var(--navy); font-weight: 800; margin-bottom: 6px; }
+    .barber-card p { font-size: 13.5px; color: var(--muted); }
+
+    /* Contact & Enquiry */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .loc-box, .form-box {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .loc-box h3, .form-box h3 {
+      font-size: 19px;
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+    .loc-item { margin-bottom: 14px; font-size: 14.5px; color: #334155; }
+    .loc-item strong {
+      display: block;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      margin-bottom: 2px;
+    }
+    .form-box p.sub { font-size: 13.5px; color: #64748b; margin-bottom: 16px; }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--navy);
+      background: #f8fafc;
+      font-family: inherit;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--crimson);
+      background: #ffffff;
+    }
+    textarea { height: 90px; resize: vertical; margin-bottom: 14px; }
+    .submit-btn {
+      width: 100%;
+      background: var(--crimson);
+      color: #ffffff;
+      border: none;
+      padding: 13px 18px;
+      font-size: 14.5px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .submit-btn:hover { background: var(--crimson-dark); }
+
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 26px 0 42px;
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .hero, .price-grid, .barber-grid, .contact-grid, .form-row {
+        grid-template-columns: 1fr;
+      }
+      .hero-wrap { padding: 30px 0 38px; }
+      .section { padding: 36px 0; }
+      h1 { font-size: 29px; }
+      h2 { font-size: 23px; }
+      .cta-row a { flex: 1 1 100%; text-align: center; }
+      .brand-text .name { font-size: 15.5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">
+    <strong>Concept Preview for José &amp; Browns Bay Traditional Barbers</strong> · Prices &amp; hours synced from your Setmore &amp; fully editable before launch
+  </div>
+
+  <div class="nav-wrap">
+    <div class="container nav">
+      <a href="#" class="brand">
+        <div class="monogram">BB</div>
+        <div class="brand-text">
+          <div class="name">Browns Bay Traditional Barbers</div>
+          <div class="sub">86A Clyde Road · Kiwi &amp; Local Owned Since 2000</div>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <nav class="nav-links">
+          <a href="#prices">Price Board</a>
+          <a href="#booking">Walk-Ins &amp; Bookings</a>
+          <a href="#contact">Find Us</a>
+        </nav>
+        <a href="tel:+6494795660" class="nav-call">Call 09 479 5660</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero-wrap">
+    <div class="container hero">
+      <div>
+        <div class="rating-chip">★ 4.8 Google Rating (290+ Reviews) · Est. 2000</div>
+        <h1>Traditional Barbering &amp; Precision Fades in the Heart of Browns Bay</h1>
+        <p class="hero-intro">
+          Proudly Kiwi and locally owned at 86A Clyde Road for over 25 years. Drop in 7 days a week for classic scissor cuts, razor-sharp skin fades, beard line-ups, and quality men's grooming — no appointment needed for walk-ins.
+        </p>
+        <div class="badge-row">
+          <span class="badge-pill">Walk-Ins Welcome 7 Days</span>
+          <span class="badge-pill">30+ Years Barbering Craft</span>
+          <span class="badge-pill">Thu–Sat Midday Setmore Slots</span>
+        </div>
+        <div class="cta-row">
+          <a href="https://traditionalbarbers.setmore.com/" target="_blank" rel="noopener" class="btn-primary">Book Online (Setmore) →</a>
+          <a href="tel:+6494795660" class="btn-secondary">Call 09 479 5660</a>
+          <a href="https://maps.app.goo.gl/qfBEnECGJHXxnhab8" target="_blank" rel="noopener" class="btn-outline">Google Maps Directions</a>
+        </div>
+      </div>
+
+      <div class="info-card" id="booking">
+        <h3>Shop Walk-In Hours (Open 7 Days)</h3>
+        <div class="info-address">86A Clyde Road, Browns Bay, Auckland 0630</div>
+        <div class="sub-label">Walk-Ins All Day Every Day</div>
+        <div class="hour-row">
+          <span class="hour-day">Monday – Friday</span>
+          <span class="hour-time">9:00 AM – 5:30 PM</span>
+        </div>
+        <div class="hour-row">
+          <span class="hour-day">Saturday</span>
+          <span class="hour-time">9:00 AM – 4:00 PM</span>
+        </div>
+        <div class="hour-row">
+          <span class="hour-day">Sunday</span>
+          <span class="hour-time">9:30 AM – 4:00 PM</span>
+        </div>
+
+        <div class="policy-box">
+          <strong>Online Appointments (11am – 2pm Window):</strong><br />
+          • <strong>José:</strong> Bookings available Thu &amp; Fri 11:00am – 2:00pm<br />
+          • <strong>Chaz:</strong> Bookings available Thu, Fri &amp; Sat 11:00am – 2:00pm<br />
+          <em>All other hours &amp; days are walk-ins with our full barber team!</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Service &amp; Price Board</h2>
+          <p class="section-sub">Straightforward local pricing for men, students, school boys, and senior lads.</p>
+        </div>
+        <span class="sample-note">Walk-ins 7 days · Or book Thu–Sat 11am–2pm online</span>
+      </div>
+
+      <div class="price-grid">
+        <div class="menu-col">
+          <div class="menu-col-title">Classic Cuts &amp; Clippers <span>NZD</span></div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Men's Haircut</div>
+              <div class="item-meta">Tailored scissor &amp; clipper cut · ~35 mins</div>
+            </div>
+            <div class="item-price">$38</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Long Hair Cut</div>
+              <div class="item-meta">Full restyle &amp; scissor work · ~40 mins</div>
+            </div>
+            <div class="item-price">$50</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">All Over Clipper Cut</div>
+              <div class="item-meta">Clean buzz cut &amp; neck tidy · ~20 mins</div>
+            </div>
+            <div class="item-price">$25</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Senior Lads</div>
+              <div class="item-meta">Full head $28 · Back &amp; sides only $20</div>
+            </div>
+            <div class="item-price">$28</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Uni Student Cut</div>
+              <div class="item-meta">Excluding fades / taper fades · ~30 mins</div>
+            </div>
+            <div class="item-price">$35</div>
+          </div>
+        </div>
+
+        <div class="menu-col">
+          <div class="menu-col-title">Fades &amp; School Cuts <span>NZD</span></div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Skin Fade / Taper Fade</div>
+              <div class="item-meta">Seamless blended fade · ~40 mins</div>
+            </div>
+            <div class="item-price">$40</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Zero Fade / Zero Taper</div>
+              <div class="item-meta">Ultra-clean zero blend · ~45 mins</div>
+            </div>
+            <div class="item-price">$45</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Razor Fade</div>
+              <div class="item-meta">Foil/razor finish fade · ~45 mins</div>
+            </div>
+            <div class="item-price">$45</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">School Kids Cut</div>
+              <div class="item-meta">Excluding fades &amp; taper fades · ~30 mins</div>
+            </div>
+            <div class="item-price">$30</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">School Boy Skin Fade</div>
+              <div class="item-meta">Sharp school fade · ~35 mins</div>
+            </div>
+            <div class="item-price">$40</div>
+          </div>
+        </div>
+
+        <div class="menu-col">
+          <div class="menu-col-title">Combos &amp; Beard Care <span>NZD</span></div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Zero Fade + Beard</div>
+              <div class="item-meta">Complete zero fade &amp; beard sculpt · ~40 mins</div>
+            </div>
+            <div class="item-price">$65</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Skin Fade + Beard</div>
+              <div class="item-meta">Full skin fade &amp; razor beard tidy · ~55 mins</div>
+            </div>
+            <div class="item-price">$60</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Styled Haircut + Beard</div>
+              <div class="item-meta">Classic cut + beard (excl. fades) · ~45 mins</div>
+            </div>
+            <div class="item-price">$60</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Beard Trim &amp; Razor Line-Up</div>
+              <div class="item-meta">Crisp cheek &amp; neck razor finish · ~15 mins</div>
+            </div>
+            <div class="item-price">$20</div>
+          </div>
+          <div class="price-item">
+            <div>
+              <div class="item-name">Goatee Trim</div>
+              <div class="item-meta">Quick tidy &amp; shape · ~10 mins</div>
+            </div>
+            <div class="item-price">$10</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-strip">
+        <div>
+          <strong>Want to lock in a Thursday, Friday, or Saturday 11am–2pm slot with José or Chaz?</strong>
+          <p>Book online in seconds via Setmore, or just walk straight into 86A Clyde Road any day of the week.</p>
+        </div>
+        <a href="https://traditionalbarbers.setmore.com/" target="_blank" rel="noopener" class="btn-primary">Book with José or Chaz →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Why North Shore Locals Choose Us</h2>
+          <p class="section-sub">Relaxed, proper barbershop atmosphere just a short stroll from Browns Bay Beach.</p>
+        </div>
+      </div>
+      <div class="barber-grid">
+        <div class="barber-card">
+          <span class="barber-badge">Established 2000</span>
+          <h3>25+ Years on Clyde Road</h3>
+          <p>Founded by José Ramos with over 30 years of barbering craftsmanship, looking after generations of East Coast Bays families.</p>
+        </div>
+        <div class="barber-card">
+          <span class="barber-badge">4 Experienced Barbers</span>
+          <h3>Walk-Ins Every Day</h3>
+          <p>No need to plan days ahead — our team is on the floor 7 days a week for walk-in cuts, fades, and beard trims.</p>
+        </div>
+        <div class="barber-card">
+          <span class="barber-badge">Grooming Essentials</span>
+          <h3>Quality Products In-Store</h3>
+          <p>Stocking trusted pomades, clays, beard oils, and shaving gear to keep your cut sharp between visits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="loc-box">
+        <h3>Visit Browns Bay Traditional Barbers</h3>
+        <div class="loc-item">
+          <strong>Shop Address</strong>
+          86A Clyde Road, Browns Bay, Auckland 0630
+        </div>
+        <div class="loc-item">
+          <strong>Phone</strong>
+          <a href="tel:+6494795660" style="color:var(--crimson);font-weight:700;">09 479 5660</a>
+        </div>
+        <div class="loc-item">
+          <strong>Walk-In Hours</strong>
+          Mon–Fri 9:00am–5:30pm · Sat 9:00am–4:00pm · Sun 9:30am–4:00pm
+        </div>
+        <div class="loc-item" style="margin-bottom:0;">
+          <strong>Directions &amp; Parking</strong>
+          Right in Browns Bay Village with convenient street and village parking nearby.<br />
+          <a href="https://maps.app.goo.gl/qfBEnECGJHXxnhab8" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;color:var(--navy);font-weight:700;text-decoration:underline;">Open in Google Maps ↗</a>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <h3>Send Us a Quick Message</h3>
+        <p class="sub">Questions about group/wedding cuts, walk-in times, or products? Drop us a note below.</p>
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact" />
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field" /></label></p>
+          <div class="form-row">
+            <div>
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Mark Taylor" required />
+            </div>
+            <div>
+              <label for="phone">Phone or Email</label>
+              <input type="text" id="phone" name="contact_detail" placeholder="021 123 4567" required />
+            </div>
+          </div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="How can José and the team help?" required></textarea>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Browns Bay Traditional Barbers · 86A Clyde Road, Browns Bay, Auckland</div>
+      <div>Phone: 09 479 5660 · Kiwi &amp; Locally Owned</div>
+    </div>
+  </footer>
+</body>
+</html>
