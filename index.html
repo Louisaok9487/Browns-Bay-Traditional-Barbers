@@ -351,6 +351,18 @@
       font-weight: 700;
     }
 
+    .setmore-cat-group { margin-bottom: 22px; }
+    .setmore-cat-group:last-of-type { margin-bottom: 0; }
+    .setmore-cat-group.is-hidden { display: none; }
+    .setmore-cat-heading {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+      padding-left: 2px;
+    }
     .setmore-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -684,221 +696,230 @@
       <div class="section-head">
         <div>
           <h2>Service &amp; Price Board</h2>
-          <p class="section-sub">Tap any cut below to book a Thu–Sat midday slot on Setmore, or walk straight in 7 days a week.</p>
+          <p class="section-sub">Ordered exactly as listed on Setmore. Tap any service to book a Thu–Sat midday slot, or walk straight in 7 days a week.</p>
         </div>
       </div>
 
       <div class="filter-bar" role="tablist" aria-label="Service categories">
-        <button type="button" class="filter-btn active" data-filter="all">All Services (17)</button>
-        <button type="button" class="filter-btn" data-filter="fades">Fades &amp; Tapers</button>
-        <button type="button" class="filter-btn" data-filter="classic">Classic, Students &amp; Seniors</button>
-        <button type="button" class="filter-btn" data-filter="beard">Beards &amp; Cut Combos</button>
+        <button type="button" class="filter-btn active" data-filter="all">All Hair Styles (17)</button>
+        <button type="button" class="filter-btn" data-filter="taper-group">Taper Fades (1)</button>
+        <button type="button" class="filter-btn" data-filter="other-group">Other (16)</button>
       </div>
 
-      <div class="setmore-grid" id="service-grid">
-        <!-- 1. Taper fades -->
-        <a data-service-key="taper-fades" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=cec19567-abf5-4418-bec6-46f3739263b1&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="fades">
-          <div class="service-left">
-            <img src="images/taper-fades.png" alt="Taper fades" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Taper Fades</div>
-              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$40</span></div>
+      <!-- Setmore Group 1: TAPER FADES -->
+      <div class="setmore-cat-group" data-group="taper-group">
+        <div class="setmore-cat-heading">Taper Fades</div>
+        <div class="setmore-grid">
+          <!-- 1. Taper fades -->
+          <a data-service-key="taper-fades" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=cec19567-abf5-4418-bec6-46f3739263b1&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="taper-group">
+            <div class="service-left">
+              <img src="images/taper-fades.png" alt="Taper fades" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">Taper fades</div>
+                <div class="service-meta"><span>40 mins</span> · <span class="service-price">$40</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
+        </div>
+      </div>
 
-        <!-- 2. Skin Fades -->
-        <a data-service-key="skin-fades" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=7ce418d4-64b5-4db0-9f63-a06eada039c0&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="fades">
-          <div class="service-left">
-            <img src="images/skin-fades.png" alt="Skin Fades" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Skin Fades</div>
-              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$40</span></div>
+      <!-- Setmore Group 2: OTHER (Exact 1-to-16 order from Setmore) -->
+      <div class="setmore-cat-group" data-group="other-group">
+        <div class="setmore-cat-heading">Other</div>
+        <div class="setmore-grid">
+          <!-- 2. ZERO FADE & BEARD -->
+          <a data-service-key="zero-fade-beard" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=4a3d563f-9377-41bb-b8cd-c3b5b74e0e80&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <div class="service-fallback-icon" aria-hidden="true">ZF+B</div>
+              <div class="service-info">
+                <div class="service-name">ZERO FADE &amp; BEARD</div>
+                <div class="service-meta"><span>40 mins</span> · <span class="service-price">$65</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 3. Zero taper fade -->
-        <a data-service-key="zero-taper-fade" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=b8ed4563-3d8d-454a-b8e6-eeb5aa1fb141&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="fades">
-          <div class="service-left">
-            <img src="images/zero-taper-fade.png" alt="Zero taper fade" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Zero Taper Fade</div>
-              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$45</span></div>
+          <!-- 3. Zero taper fade -->
+          <a data-service-key="zero-taper-fade" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=b8ed4563-3d8d-454a-b8e6-eeb5aa1fb141&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/zero-taper-fade.png" alt="Zero taper fade" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">Zero taper fade</div>
+                <div class="service-meta"><span>40 mins</span> · <span class="service-price">$45</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 4. Zero fade -->
-        <a data-service-key="zero-fade" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=300f991c-4fa5-4111-9c49-190802c8f5d1&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="fades">
-          <div class="service-left">
-            <img src="images/zero-fade.png" alt="Zero fade" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Zero Fade</div>
-              <div class="service-meta"><span>45 mins</span> · <span class="service-price">$45</span></div>
+          <!-- 4. Zero fade -->
+          <a data-service-key="zero-fade" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=300f991c-4fa5-4111-9c49-190802c8f5d1&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/zero-fade.png" alt="Zero fade" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">Zero fade</div>
+                <div class="service-meta"><span>45 mins</span> · <span class="service-price">$45</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 5. Razor Fades -->
-        <a data-service-key="razor-fades" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
-          <div class="service-left">
-            <img src="images/razor-fades.png" alt="Razor Fades" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Razor Fades</div>
-              <div class="service-meta"><span>45 mins</span> · <span class="service-price">$45</span></div>
+          <!-- 5. MENS HAIRCUT -->
+          <a data-service-key="mens-haircut" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=cdf91fe2-bfab-4966-b1ee-77b9848d6b50&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/mens-haircut.png" alt="MENS HAIRCUT" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">MENS HAIRCUT</div>
+                <div class="service-meta"><span>35 mins</span> · <span class="service-price">$38</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 6. School Boy Skin Fade -->
-        <a data-service-key="school-boy-skin-fade" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="fades">
-          <div class="service-left">
-            <img src="images/school-boy-skin-fade.png" alt="School Boy Skin Fade" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">School Boy Skin Fade</div>
-              <div class="service-meta"><span>35 mins</span> · <span class="service-price">$40</span></div>
+          <!-- 6. UNI-STUDENT- excluding fades/taper fades -->
+          <a data-service-key="uni-student" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=04a501d3-a129-4c32-818e-f9fcdb612d65&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/uni-student.png" alt="UNI-STUDENT- excluding fades/taper fades" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">UNI-STUDENT- excluding fades/taper fades</div>
+                <div class="service-meta"><span>30 mins</span> · <span class="service-price">$35</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 7. Men's Haircut -->
-        <a data-service-key="mens-haircut" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=cdf91fe2-bfab-4966-b1ee-77b9848d6b50&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="classic">
-          <div class="service-left">
-            <img src="images/mens-haircut.png" alt="Men's Haircut" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Men's Haircut</div>
-              <div class="service-meta"><span>35 mins</span> · <span class="service-price">$38</span></div>
+          <!-- 7. SCHOOL KIDS-excluding Fades & Taper Fades -->
+          <a data-service-key="school-kids" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=44a7f255-302f-44ed-81cf-2dbf70213d01&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/school-kids.png" alt="SCHOOL KIDS-excluding Fades & Taper Fades" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">SCHOOL KIDS-excluding Fades &amp; Taper Fades</div>
+                <div class="service-meta"><span>30 mins</span> · <span class="service-price">$30</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 8. Long Hair Cuts -->
-        <a data-service-key="long-hair-cuts" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=2180dc59-495c-4266-b0d3-68a99f2e927f&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="classic">
-          <div class="service-left">
-            <img src="images/long-hair-cuts.png" alt="Long Hair Cuts" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Long Hair Cuts</div>
-              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$50</span></div>
+          <!-- 8. SKIN FADES -->
+          <a data-service-key="skin-fades" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=7ce418d4-64b5-4db0-9f63-a06eada039c0&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/skin-fades.png" alt="SKIN FADES" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">SKIN FADES</div>
+                <div class="service-meta"><span>40 mins</span> · <span class="service-price">$40</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 9. All Over Clipper Cut -->
-        <a data-service-key="all-over-clipper-cut" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="classic">
-          <div class="service-left">
-            <img src="images/all-over-clipper-cut.png" alt="All Over Clipper Cut" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">All Over Clipper Cut</div>
-              <div class="service-meta"><span>20 mins</span> · <span class="service-price">$25</span></div>
+          <!-- 9. SENIOR LADS -->
+          <a data-service-key="senior-lads" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=bd039700-c601-43de-bce2-06a4958e4f95&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/senior-lads.png" alt="SENIOR LADS" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">SENIOR LADS</div>
+                <div class="service-meta"><span>20 mins</span> · <span class="service-price">$28</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 10. Uni-Student -->
-        <a data-service-key="uni-student" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=04a501d3-a129-4c32-818e-f9fcdb612d65&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="classic">
-          <div class="service-left">
-            <img src="images/uni-student.png" alt="Uni-Student Haircut" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Uni-Student (Excl. Fades / Taper Fades)</div>
-              <div class="service-meta"><span>30 mins</span> · <span class="service-price">$35</span></div>
+          <!-- 10. LONG HAIR CUTS -->
+          <a data-service-key="long-hair-cuts" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=2180dc59-495c-4266-b0d3-68a99f2e927f&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/long-hair-cuts.png" alt="LONG HAIR CUTS" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">LONG HAIR CUTS</div>
+                <div class="service-meta"><span>40 mins</span> · <span class="service-price">$50</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 11. School Kids -->
-        <a data-service-key="school-kids" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=44a7f255-302f-44ed-81cf-2dbf70213d01&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="classic">
-          <div class="service-left">
-            <img src="images/school-kids.png" alt="School Kids Haircut" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">School Kids (Excl. Fades &amp; Taper Fades)</div>
-              <div class="service-meta"><span>30 mins</span> · <span class="service-price">$30</span></div>
+          <!-- 11. BEARD TRIM razor line up -->
+          <a data-service-key="beard-trim-razor-line-up" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=3c2cb985-91bd-49f4-9320-29fe8166af9d&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/beard-trim-razor-line-up.png" alt="BEARD TRIM razor line up" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">BEARD TRIM razor line up</div>
+                <div class="service-meta"><span>15 mins</span> · <span class="service-price">$20</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 12. Senior Lads -->
-        <a data-service-key="senior-lads" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=bd039700-c601-43de-bce2-06a4958e4f95&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="classic">
-          <div class="service-left">
-            <img src="images/senior-lads.png" alt="Senior Lads Cut" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Senior Lads</div>
-              <div class="service-meta"><span>20 mins · Full head $28 (Back &amp; sides $20)</span> · <span class="service-price">$28</span></div>
+          <!-- 12. GOATEES -->
+          <a data-service-key="goatees" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=85e21d1e-4fad-4b33-a131-fab7f23b2e01&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/goatees.png" alt="GOATEES" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">GOATEES</div>
+                <div class="service-meta"><span>10 mins</span> · <span class="service-price">$10</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 13. Skin Fade + Beard -->
-        <a data-service-key="skin-fade-beard" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="beard">
-          <div class="service-left">
-            <img src="images/skin-fade-beard.png" alt="Skin Fade + Beard" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Skin Fade + Beard</div>
-              <div class="service-meta"><span>55 mins</span> · <span class="service-price">$60</span></div>
+          <!-- 13. STYLED HAIR CUT +BEARD- (excluding fades$ -->
+          <a data-service-key="styled-hair-cut-beard" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=1f8a64b9-cbe1-49c8-ad56-d9672b19f0dc&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/styled-hair-cut-beard.png" alt="STYLED HAIR CUT +BEARD- (excluding fades)" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">STYLED HAIR CUT +BEARD- (excluding fades)</div>
+                <div class="service-meta"><span>45 mins</span> · <span class="service-price">$60</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 14. Zero Fade & Beard -->
-        <a data-service-key="zero-fade-beard" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=4a3d563f-9377-41bb-b8cd-c3b5b74e0e80&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="beard">
-          <div class="service-left">
-            <div class="service-fallback-icon" aria-hidden="true">ZF+B</div>
-            <div class="service-info">
-              <div class="service-name">Zero Fade &amp; Beard</div>
-              <div class="service-meta"><span>40 mins</span> · <span class="service-price">$65</span></div>
+          <!-- 14. SCHOOL BOY SKIN FADE -->
+          <a data-service-key="school-boy-skin-fade" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/school-boy-skin-fade.png" alt="SCHOOL BOY SKIN FADE" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">SCHOOL BOY SKIN FADE</div>
+                <div class="service-meta"><span>35 mins</span> · <span class="service-price">$40</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 15. Styled Hair Cut + Beard -->
-        <a data-service-key="styled-hair-cut-beard" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=1f8a64b9-cbe1-49c8-ad56-d9672b19f0dc&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="beard">
-          <div class="service-left">
-            <img src="images/styled-hair-cut-beard.png" alt="Styled Hair Cut + Beard" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Styled Hair Cut + Beard (Excl. Fades)</div>
-              <div class="service-meta"><span>45 mins</span> · <span class="service-price">$60</span></div>
+          <!-- 15. SKIN FADE +BEARD -->
+          <a data-service-key="skin-fade-beard" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/skin-fade-beard.png" alt="SKIN FADE +BEARD" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">SKIN FADE +BEARD</div>
+                <div class="service-meta"><span>55 mins</span> · <span class="service-price">$60</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 16. Beard Trim Razor Line Up -->
-        <a data-service-key="beard-trim-razor-line-up" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=3c2cb985-91bd-49f4-9320-29fe8166af9d&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="beard">
-          <div class="service-left">
-            <img src="images/beard-trim-razor-line-up.png" alt="Beard Trim Razor Line Up" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Beard Trim Razor Line-Up</div>
-              <div class="service-meta"><span>15 mins</span> · <span class="service-price">$20</span></div>
+          <!-- 16. ALL OVER CLIPPER CUT -->
+          <a data-service-key="all-over-clipper-cut" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/all-over-clipper-cut.png" alt="ALL OVER CLIPPER CUT" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">ALL OVER CLIPPER CUT</div>
+                <div class="service-meta"><span>20 mins</span> · <span class="service-price">$25</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
 
-        <!-- 17. Goatees -->
-        <a data-service-key="goatees" href="https://traditionalbarbers.setmore.com/book?step=staff&amp;products=85e21d1e-4fad-4b33-a131-fab7f23b2e01&amp;type=service" target="_blank" rel="noopener" class="service-card" data-cat="beard">
-          <div class="service-left">
-            <img src="images/goatees.png" alt="Goatees" class="service-thumb" loading="lazy" />
-            <div class="service-info">
-              <div class="service-name">Goatees</div>
-              <div class="service-meta"><span>10 mins</span> · <span class="service-price">$10</span></div>
+          <!-- 17. RAZOR FADES -->
+          <a data-service-key="razor-fades" href="https://traditionalbarbers.setmore.com/book" target="_blank" rel="noopener" class="service-card" data-cat="other-group">
+            <div class="service-left">
+              <img src="images/razor-fades.png" alt="RAZOR FADES" class="service-thumb" loading="lazy" />
+              <div class="service-info">
+                <div class="service-name">RAZOR FADES</div>
+                <div class="service-meta"><span>45 mins</span> · <span class="service-price">$45</span></div>
+              </div>
             </div>
-          </div>
-          <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
-        </a>
+            <div class="service-right"><span class="book-pill">Book</span><span class="chevron">›</span></div>
+          </a>
+        </div>
       </div>
 
       <div class="book-strip">
@@ -996,26 +1017,26 @@
 
   <script>
     (function () {
-      // Direct Setmore step=staff deep-link UUIDs per service (paste either UUID or full URL)
+      // Ordered 1-to-17 identically to Setmore (paste UUID or full URL for any item)
       var SETMORE_BASE = "https://traditionalbarbers.setmore.com/book";
       var SETMORE_PRODUCT_IDS = {
-        "taper-fades": "cec19567-abf5-4418-bec6-46f3739263b1", // Note: Category header UUID is 7d5e57f5-f285-4fcc-afed-cf89798842dc
-        "skin-fades": "7ce418d4-64b5-4db0-9f63-a06eada039c0",
+        "taper-fades": "cec19567-abf5-4418-bec6-46f3739263b1",
+        "zero-fade-beard": "4a3d563f-9377-41bb-b8cd-c3b5b74e0e80",
         "zero-taper-fade": "b8ed4563-3d8d-454a-b8e6-eeb5aa1fb141",
         "zero-fade": "300f991c-4fa5-4111-9c49-190802c8f5d1",
-        "razor-fades": "", // Below initial scroll on Setmore; falls back cleanly to /book until pasted
-        "school-boy-skin-fade": "", // Below initial scroll on Setmore; falls back cleanly to /book until pasted
         "mens-haircut": "cdf91fe2-bfab-4966-b1ee-77b9848d6b50",
-        "long-hair-cuts": "2180dc59-495c-4266-b0d3-68a99f2e927f",
-        "all-over-clipper-cut": "", // Below initial scroll on Setmore; falls back cleanly to /book until pasted
         "uni-student": "04a501d3-a129-4c32-818e-f9fcdb612d65",
         "school-kids": "44a7f255-302f-44ed-81cf-2dbf70213d01",
+        "skin-fades": "7ce418d4-64b5-4db0-9f63-a06eada039c0",
         "senior-lads": "bd039700-c601-43de-bce2-06a4958e4f95",
-        "skin-fade-beard": "", // Below initial scroll on Setmore; falls back cleanly to /book until pasted
-        "zero-fade-beard": "4a3d563f-9377-41bb-b8cd-c3b5b74e0e80",
-        "styled-hair-cut-beard": "1f8a64b9-cbe1-49c8-ad56-d9672b19f0dc",
+        "long-hair-cuts": "2180dc59-495c-4266-b0d3-68a99f2e927f",
         "beard-trim-razor-line-up": "3c2cb985-91bd-49f4-9320-29fe8166af9d",
-        "goatees": "85e21d1e-4fad-4b33-a131-fab7f23b2e01"
+        "goatees": "85e21d1e-4fad-4b33-a131-fab7f23b2e01",
+        "styled-hair-cut-beard": "1f8a64b9-cbe1-49c8-ad56-d9672b19f0dc",
+        "school-boy-skin-fade": "",
+        "skin-fade-beard": "",
+        "all-over-clipper-cut": "",
+        "razor-fades": ""
       };
 
       var cards = document.querySelectorAll(".service-card");
@@ -1035,15 +1056,16 @@
       }
 
       var buttons = document.querySelectorAll(".filter-btn");
+      var groups = document.querySelectorAll(".setmore-cat-group");
       for (var i = 0; i < buttons.length; i++) {
         buttons[i].addEventListener("click", function () {
           var cat = this.getAttribute("data-filter");
           for (var b = 0; b < buttons.length; b++) {
             buttons[b].classList.toggle("active", buttons[b] === this);
           }
-          for (var c = 0; c < cards.length; c++) {
-            var itemCat = cards[c].getAttribute("data-cat");
-            cards[c].classList.toggle("is-hidden", cat !== "all" && itemCat !== cat);
+          for (var g = 0; g < groups.length; g++) {
+            var grpName = groups[g].getAttribute("data-group");
+            groups[g].classList.toggle("is-hidden", cat !== "all" && grpName !== cat);
           }
         });
       }
